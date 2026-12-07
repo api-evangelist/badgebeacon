@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BadgeBeacon provides verifiable digital credentials using Open Badges and Ed25519‑signed certificates. Organizations can issue, verify, revoke, renew and export credentials, with live status tracking via a public registry. The platform offers a 14‑day free trial, tiered paid plans, and tools for certificate management and validation.
+BadgeBeacon provides a platform for issuing and verifying digital credentials, including Open Badges and W3C Verifiable Credentials. Organizations can create, sign, and manage certificates using Ed25519 signatures, and recipients can present these credentials for verification. The service offers APIs for credential issuance, validation, revocation, and status checks, as well as a developer portal with documentation, SDKs, and tools for integration. BadgeBeacon supports free trials and paid plans, catering to both developers and enterprises seeking secure, standards‑based digital badge solutions.
 
-**Areas:** DigitalCredentials · OpenBadges · Ed25519 · CertificateManagement · SaaS
+**Areas:** Digital Credentials · Verifiable Credentials · Open Badges · Ed25519 · API Platform · SaaS
 
 ## BadgeBeacon on APIs.io
 
 Everything profiled for BadgeBeacon is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/badgebeacon/](https://apis.io/providers/badgebeacon/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [BadgeBeacon API](https://apis.io/apis/badgebeacon/badgebeacon-api/) — BadgeBeacon API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
 
 ### Published properties
 
@@ -85,29 +81,6 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Badgebeacon Webhooks](https://apis.io/asyncapis/badgebeacon/badgebeacon-webhooks/)
-
-#### JSON Schema (6)
-
-The data models the API reads and writes.
-
-- [GetApiCertificatesResponse](https://apis.io/schemas/badgebeacon/badgebeacon-get-api-certificates-response/)
-- [GetApiOpenapiJsonResponse](https://apis.io/schemas/badgebeacon/badgebeacon-get-api-openapi-json-response/)
-- [GetApiVerifyResponse](https://apis.io/schemas/badgebeacon/badgebeacon-get-api-verify-response/)
-- [PostApiCertificatesIssueRequest](https://apis.io/schemas/badgebeacon/badgebeacon-post-api-certificates-issue-request/)
-- [PostApiCertificatesIssueResponse](https://apis.io/schemas/badgebeacon/badgebeacon-post-api-certificates-issue-response/)
-- [PostApiVerifyRequest](https://apis.io/schemas/badgebeacon/badgebeacon-post-api-verify-request/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Badgebeacon Context](https://apis.io/jsonld/badgebeacon/badgebeacon-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [BadgeBeacon API Rules](https://apis.io/rules/badgebeacon/badgebeacon-rules/)
 
 #### Security (2)
 
@@ -129,6 +102,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://badgebeacon.com)
 - [Documentation](https://badgebeacon.com/docs)
 - [API reference](https://badgebeacon.com/docs/)
+- [Pricing](https://badgebeacon.com/pricing)
 - [Support](https://badgebeacon.com/help)
 - [Security](https://badgebeacon.com/legal/privacy)
 - [Terms of service](https://badgebeacon.com/legal/terms)
@@ -136,18 +110,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.7** — developing · rubric 0.27.0 · scored 2026-12-07
+**Kin Score 39.2** — thin · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 62.8 |
-| Contract governance | 79.1 |
-| Operational transparency | 18.4 |
-| Developer ergonomics | 31.0 |
-| Access clarity | 49.5 |
+| Contract quality | 39.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 48.5 |
 
-**Agent readiness 30.1** — agent-ready
+**Agent readiness 25.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -155,12 +129,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -171,8 +145,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | — |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
